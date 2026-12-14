@@ -1,234 +1,342 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24412" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="NAV-VC-001">
-    <device id="retina6_12" orientation="portrait" appearance="light"/>
-    <dependencies>
-        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24412"/>
-        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
-        <capability name="System colors in document resources" minToolsVersion="11.0"/>
-        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
-    </dependencies>
-    <scenes>
+<device id="retina6_12" orientation="portrait" appearance="light"/>
+<dependencies>
+<plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24412"/>
+<capability name="Safe area layout guides" minToolsVersion="9.0"/>
+<capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+</dependencies>
+<scenes>
 <scene sceneID="SCN-NA-001">
-    <objects>
-        <navigationController id="NAV-VC-001" sceneMemberID="viewController">
-            <navigationBar key="navigationBar" contentMode="scaleToFill" id="NAV-BR-001">
-                <rect key="frame" x="0.0" y="59" width="393" height="44"/>
-                <autoresizingMask key="autoresizingMask"/>
-            </navigationBar>
-            <connections>
-                <segue destination="NVV-VC-001" kind="relationship" relationship="rootViewController" id="SEG-RT-001"/>
-            </connections>
-        </navigationController>
-        <placeholder placeholderIdentifier="IBFirstResponder" id="FRS-NA-001" sceneMemberID="firstResponder"/>
-    </objects>
-    <point key="canvasLocation" x="-600" y="0"/>
+<objects>
+<navigationController id="NAV-VC-001" customClass="NavegacionController" customModule="VentaPlazos" customModuleProvider="target" sceneMemberID="viewController">
+<navigationBar key="navigationBar" contentMode="scaleToFill" barStyle="black" id="NAV-BR-001">
+<rect key="frame" x="0.0" y="59" width="393" height="44"/>
+<autoresizingMask key="autoresizingMask"/>
+<color key="barTintColor" red="0.0392" green="0.1804" blue="0.4314" alpha="1.0" colorSpace="custom" customColorSpace="sRGB"/>
+<color key="tintColor" red="1.0000" green="1.0000" blue="1.0000" alpha="1.0" colorSpace="custom" customColorSpace="sRGB"/>
+</navigationBar>
+<connections>
+<segue destination="NVV-VC-001" kind="relationship" relationship="rootViewController" id="SEG-RT-001"/>
+</connections>
+</navigationController>
+<placeholder placeholderIdentifier="IBFirstResponder" id="FRS-NA-001" sceneMemberID="firstResponder"/>
+</objects>
+<point key="canvasLocation" x="-600" y="0"/>
 </scene>
 <scene sceneID="SCN-NV-001">
-    <objects>
-        <viewController title="Nueva Venta" id="NVV-VC-001" customClass="NuevaVentaViewController" customModule="VentaPlazos" customModuleProvider="target" sceneMemberID="viewController">
-            <view key="view" contentMode="scaleToFill" id="NVV-VW-001">
-                <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
-                <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
-                <subviews>
-<stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="STK-16-016">
-    <subviews>
-<label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Electrodoméstico" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LBL-02-002">
-    <fontDescription key="fontDescription" type="system" pointSize="17"/>
-    <nil key="textColor"/>
-    <nil key="highlightedColor"/>
+<objects>
+<viewController title="Nueva Venta" id="NVV-VC-001" customClass="NuevaVentaViewController" customModule="VentaPlazos" customModuleProvider="target" sceneMemberID="viewController">
+<view key="view" contentMode="scaleToFill" id="NVV-VW-001">
+<rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+<autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+<subviews>
+<scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" keyboardDismissMode="interactive" translatesAutoresizingMaskIntoConstraints="NO" id="SCR-38-038">
+<subviews>
+<stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="24"  translatesAutoresizingMaskIntoConstraints="NO" id="STK-32-032">
+<subviews>
+<stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="6"  translatesAutoresizingMaskIntoConstraints="NO" id="STK-27-027">
+<subviews>
+<label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Simula tu compra en cuotas" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LBL-28-028">
+<fontDescription key="fontDescription" type="boldSystem" pointSize="26"/>
+<color key="textColor" red="0.1098" green="0.1373" blue="0.2000" alpha="1.0" colorSpace="custom" customColorSpace="sRGB"/>
+<nil key="highlightedColor"/>
 </label>
-<textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Ej. Refrigeradora" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="TXF-01-001">
-    <fontDescription key="fontDescription" type="system" pointSize="17"/>
-    <textInputTraits key="textInputTraits" keyboardType="default"/>
-</textField>
-<label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Precio unitario (S/)" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LBL-05-005">
-    <fontDescription key="fontDescription" type="system" pointSize="17"/>
-    <nil key="textColor"/>
-    <nil key="highlightedColor"/>
+<label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Ingresa los datos del producto y conoce tu cuota mensual al instante." textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LBL-29-029">
+<fontDescription key="fontDescription" type="system" pointSize="15"/>
+<color key="textColor" red="0.4196" green="0.4471" blue="0.5020" alpha="1.0" colorSpace="custom" customColorSpace="sRGB"/>
+<nil key="highlightedColor"/>
 </label>
-<textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Ej. 1500" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="TXF-04-004">
-    <fontDescription key="fontDescription" type="system" pointSize="17"/>
-    <textInputTraits key="textInputTraits" keyboardType="decimalPad"/>
-</textField>
-<label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Cantidad" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LBL-08-008">
-    <fontDescription key="fontDescription" type="system" pointSize="17"/>
-    <nil key="textColor"/>
-    <nil key="highlightedColor"/>
-</label>
-<textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Ej. 2" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="TXF-07-007">
-    <fontDescription key="fontDescription" type="system" pointSize="17"/>
-    <textInputTraits key="textInputTraits" keyboardType="numberPad"/>
-</textField>
-<label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Número de meses" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LBL-11-011">
-    <fontDescription key="fontDescription" type="system" pointSize="17"/>
-    <nil key="textColor"/>
-    <nil key="highlightedColor"/>
-</label>
-<textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Ej. 12" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="TXF-10-010">
-    <fontDescription key="fontDescription" type="system" pointSize="17"/>
-    <textInputTraits key="textInputTraits" keyboardType="numberPad"/>
-</textField>
-<label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Tasa de interés mensual (%)" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LBL-14-014">
-    <fontDescription key="fontDescription" type="system" pointSize="17"/>
-    <nil key="textColor"/>
-    <nil key="highlightedColor"/>
-</label>
-<textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Ej. 2" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="TXF-13-013">
-    <fontDescription key="fontDescription" type="system" pointSize="17"/>
-    <textInputTraits key="textInputTraits" keyboardType="decimalPad"/>
-</textField>
-<button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="BTN-CA-001">
-    <buttonConfiguration key="configuration" style="filled" title="Calcular"/>
-    <connections>
-        <segue destination="RES-VC-001" kind="show" identifier="showResultado" id="SEG-SH-001"/>
-    </connections>
-</button>
-    </subviews>
+</subviews>
 </stackView>
-                </subviews>
-                <viewLayoutGuide key="safeArea" id="SAF-17-017"/>
-                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+<view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="CRD-33-033" customClass="TarjetaView" customModule="VentaPlazos" customModuleProvider="target">
+<subviews>
+<stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="18"  translatesAutoresizingMaskIntoConstraints="NO" id="STK-26-026">
+<subviews>
+<stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="8"  translatesAutoresizingMaskIntoConstraints="NO" id="GRP-02-002">
+<subviews>
+<label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="ELECTRODOMÉSTICO" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="1" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LBL-03-003">
+<fontDescription key="fontDescription" type="system" weight="semibold" pointSize="12"/>
+<color key="textColor" red="0.4196" green="0.4471" blue="0.5020" alpha="1.0" colorSpace="custom" customColorSpace="sRGB"/>
+<nil key="highlightedColor"/>
+</label>
+<textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="Ej. Refrigeradora" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="TXF-01-001" customClass="CampoTextField" customModule="VentaPlazos" customModuleProvider="target">
+<fontDescription key="fontDescription" type="system" weight="medium" pointSize="17"/>
+<textInputTraits key="textInputTraits" autocorrectionType="no" keyboardType="default"/>
+<constraints><constraint firstAttribute="height" constant="52" id="HGT-04-004"/></constraints>
+</textField>
+</subviews>
+</stackView>
+<stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="8"  translatesAutoresizingMaskIntoConstraints="NO" id="GRP-07-007">
+<subviews>
+<label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="PRECIO UNITARIO (S/)" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="1" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LBL-08-008">
+<fontDescription key="fontDescription" type="system" weight="semibold" pointSize="12"/>
+<color key="textColor" red="0.4196" green="0.4471" blue="0.5020" alpha="1.0" colorSpace="custom" customColorSpace="sRGB"/>
+<nil key="highlightedColor"/>
+</label>
+<textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="0.00" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="TXF-06-006" customClass="CampoTextField" customModule="VentaPlazos" customModuleProvider="target">
+<fontDescription key="fontDescription" type="system" weight="medium" pointSize="17"/>
+<textInputTraits key="textInputTraits" autocorrectionType="no" keyboardType="decimalPad"/>
+<constraints><constraint firstAttribute="height" constant="52" id="HGT-09-009"/></constraints>
+</textField>
+</subviews>
+</stackView>
+<stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="8"  translatesAutoresizingMaskIntoConstraints="NO" id="GRP-12-012">
+<subviews>
+<label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="CANTIDAD" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="1" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LBL-13-013">
+<fontDescription key="fontDescription" type="system" weight="semibold" pointSize="12"/>
+<color key="textColor" red="0.4196" green="0.4471" blue="0.5020" alpha="1.0" colorSpace="custom" customColorSpace="sRGB"/>
+<nil key="highlightedColor"/>
+</label>
+<textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="1" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="TXF-11-011" customClass="CampoTextField" customModule="VentaPlazos" customModuleProvider="target">
+<fontDescription key="fontDescription" type="system" weight="medium" pointSize="17"/>
+<textInputTraits key="textInputTraits" autocorrectionType="no" keyboardType="numberPad"/>
+<constraints><constraint firstAttribute="height" constant="52" id="HGT-14-014"/></constraints>
+</textField>
+</subviews>
+</stackView>
+<stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="8"  translatesAutoresizingMaskIntoConstraints="NO" id="GRP-17-017">
+<subviews>
+<label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="NÚMERO DE MESES" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="1" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LBL-18-018">
+<fontDescription key="fontDescription" type="system" weight="semibold" pointSize="12"/>
+<color key="textColor" red="0.4196" green="0.4471" blue="0.5020" alpha="1.0" colorSpace="custom" customColorSpace="sRGB"/>
+<nil key="highlightedColor"/>
+</label>
+<textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="12" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="TXF-16-016" customClass="CampoTextField" customModule="VentaPlazos" customModuleProvider="target">
+<fontDescription key="fontDescription" type="system" weight="medium" pointSize="17"/>
+<textInputTraits key="textInputTraits" autocorrectionType="no" keyboardType="numberPad"/>
+<constraints><constraint firstAttribute="height" constant="52" id="HGT-19-019"/></constraints>
+</textField>
+</subviews>
+</stackView>
+<stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="8"  translatesAutoresizingMaskIntoConstraints="NO" id="GRP-22-022">
+<subviews>
+<label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="TASA DE INTERÉS MENSUAL (%)" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="1" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LBL-23-023">
+<fontDescription key="fontDescription" type="system" weight="semibold" pointSize="12"/>
+<color key="textColor" red="0.4196" green="0.4471" blue="0.5020" alpha="1.0" colorSpace="custom" customColorSpace="sRGB"/>
+<nil key="highlightedColor"/>
+</label>
+<textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="0.0" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="TXF-21-021" customClass="CampoTextField" customModule="VentaPlazos" customModuleProvider="target">
+<fontDescription key="fontDescription" type="system" weight="medium" pointSize="17"/>
+<textInputTraits key="textInputTraits" autocorrectionType="no" keyboardType="decimalPad"/>
+<constraints><constraint firstAttribute="height" constant="52" id="HGT-24-024"/></constraints>
+</textField>
+</subviews>
+</stackView>
+</subviews>
+</stackView>
+</subviews>
 <constraints>
-    <constraint firstItem="STK-16-016" firstAttribute="top" secondItem="SAF-17-017" secondAttribute="top" constant="24" id="CTT-44-044"/>
-    <constraint firstItem="STK-16-016" firstAttribute="leading" secondItem="SAF-17-017" secondAttribute="leading" constant="20" id="CTL-45-045"/>
-    <constraint firstItem="SAF-17-017" firstAttribute="trailing" secondItem="STK-16-016" secondAttribute="trailing" constant="20" id="CTR-46-046"/>
+<constraint firstItem="STK-26-026" firstAttribute="top" secondItem="CRD-33-033" secondAttribute="top" constant="20" id="CN-34-034"/>
+<constraint firstItem="STK-26-026" firstAttribute="leading" secondItem="CRD-33-033" secondAttribute="leading" constant="20" id="CN-35-035"/>
+<constraint firstItem="CRD-33-033" firstAttribute="trailing" secondItem="STK-26-026" secondAttribute="trailing" constant="20" id="CN-36-036"/>
+<constraint firstItem="CRD-33-033" firstAttribute="bottom" secondItem="STK-26-026" secondAttribute="bottom" constant="20" id="CN-37-037"/>
 </constraints>
-            </view>
-            <navigationItem key="navigationItem" title="Nueva Venta" id="NAI-47-047"/>
-            <connections>
-<outlet property="txtNombre" destination="TXF-01-001" id="OUT-03-003"/>
-<outlet property="txtPrecio" destination="TXF-04-004" id="OUT-06-006"/>
-<outlet property="txtCantidad" destination="TXF-07-007" id="OUT-09-009"/>
-<outlet property="txtMeses" destination="TXF-10-010" id="OUT-12-012"/>
-<outlet property="txtTasa" destination="TXF-13-013" id="OUT-15-015"/>
-            </connections>
-        </viewController>
-        <placeholder placeholderIdentifier="IBFirstResponder" id="FRS-48-048" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
-    </objects>
-    <point key="canvasLocation" x="0" y="0"/>
+
+</view>
+<button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="BTN-CA-001" customClass="BotonPrincipal" customModule="VentaPlazos" customModuleProvider="target">
+<constraints><constraint firstAttribute="height" constant="56" id="HGT-30-030"/></constraints>
+<buttonConfiguration key="configuration" style="filled" title="Calcular"/>
+<connections>
+<segue destination="RES-VC-001" kind="show" identifier="showResultado" id="SEG-SH-001"/>
+</connections>
+</button>
+<label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Los montos incluyen IGV (18 %). Cálculo referencial." textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LBL-31-031">
+<fontDescription key="fontDescription" type="system" pointSize="13"/>
+<color key="textColor" red="0.4196" green="0.4471" blue="0.5020" alpha="1.0" colorSpace="custom" customColorSpace="sRGB"/>
+<nil key="highlightedColor"/>
+</label>
+</subviews>
+</stackView>
+</subviews>
+<constraints>
+<constraint firstItem="STK-32-032" firstAttribute="top" secondItem="SCR-38-038" secondAttribute="top" constant="28" id="CN-40-040"/>
+<constraint firstItem="STK-32-032" firstAttribute="leading" secondItem="SCR-38-038" secondAttribute="leading" constant="20" id="CN-41-041"/>
+<constraint firstItem="SCR-38-038" firstAttribute="trailing" secondItem="STK-32-032" secondAttribute="trailing" constant="20" id="CN-42-042"/>
+<constraint firstItem="SCR-38-038" firstAttribute="bottom" secondItem="STK-32-032" secondAttribute="bottom" constant="32" id="CN-43-043"/>
+<constraint firstItem="STK-32-032" firstAttribute="width" secondItem="SCR-38-038" secondAttribute="width" constant="-40" id="CN-44-044"/>
+</constraints>
+</scrollView>
+</subviews>
+<viewLayoutGuide key="safeArea" id="SAF-39-039"/>
+<color key="backgroundColor" red="0.9608" green="0.9686" blue="0.9804" alpha="1.0" colorSpace="custom" customColorSpace="sRGB"/>
+<constraints>
+<constraint firstItem="SCR-38-038" firstAttribute="top" secondItem="SAF-39-039" secondAttribute="top" id="CN-45-045"/>
+<constraint firstItem="SCR-38-038" firstAttribute="leading" secondItem="NVV-VW-001" secondAttribute="leading" id="CN-46-046"/>
+<constraint firstItem="NVV-VW-001" firstAttribute="trailing" secondItem="SCR-38-038" secondAttribute="trailing" id="CN-47-047"/>
+<constraint firstItem="NVV-VW-001" firstAttribute="bottom" secondItem="SCR-38-038" secondAttribute="bottom" id="CN-48-048"/>
+</constraints>
+</view>
+<navigationItem key="navigationItem" title="Nueva Venta" id="NAI-93-093"/>
+<connections>
+<outlet property="txtNombre" destination="TXF-01-001" id="OUT-05-005"/>
+<outlet property="txtPrecio" destination="TXF-06-006" id="OUT-10-010"/>
+<outlet property="txtCantidad" destination="TXF-11-011" id="OUT-15-015"/>
+<outlet property="txtMeses" destination="TXF-16-016" id="OUT-20-020"/>
+<outlet property="txtTasa" destination="TXF-21-021" id="OUT-25-025"/>
+</connections>
+</viewController>
+<placeholder placeholderIdentifier="IBFirstResponder" id="FRS-94-094" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+</objects>
+<point key="canvasLocation" x="0" y="0"/>
 </scene>
 <scene sceneID="SCN-RS-001">
-    <objects>
-        <viewController title="Resultado" id="RES-VC-001" customClass="ResultadoViewController" customModule="VentaPlazos" customModuleProvider="target" sceneMemberID="viewController">
-            <view key="view" contentMode="scaleToFill" id="RES-VW-001">
-                <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
-                <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
-                <subviews>
-<stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="16" translatesAutoresizingMaskIntoConstraints="NO" id="STK-42-042">
-    <subviews>
-<stackView opaque="NO" contentMode="scaleToFill" axis="horizontal" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="ROW-19-019">
-    <subviews>
-<label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Subtotal" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LBL-20-020">
-    <fontDescription key="fontDescription" type="system" pointSize="17"/>
-    <nil key="textColor"/>
-    <nil key="highlightedColor"/>
+<objects>
+<viewController title="Resultado" id="RES-VC-001" customClass="ResultadoViewController" customModule="VentaPlazos" customModuleProvider="target" sceneMemberID="viewController">
+<view key="view" contentMode="scaleToFill" id="RES-VW-001">
+<rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+<autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+<subviews>
+<stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="14"  translatesAutoresizingMaskIntoConstraints="NO" id="STK-77-077">
+<subviews>
+<view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="CRD-78-078" customClass="TarjetaView" customModule="VentaPlazos" customModuleProvider="target">
+<subviews>
+<stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="6"  translatesAutoresizingMaskIntoConstraints="NO" id="STK-51-051">
+<subviews>
+<label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="TU CUOTA MENSUAL" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="1" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LBL-52-052">
+<fontDescription key="fontDescription" type="system" weight="semibold" pointSize="12"/>
+<color key="textColor" red="1.0000" green="1.0000" blue="1.0000" alpha="0.7" colorSpace="custom" customColorSpace="sRGB"/>
+<nil key="highlightedColor"/>
 </label>
-<label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="S/ 0.00" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="VAL-18-018">
-    <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
-    <nil key="textColor"/>
-    <nil key="highlightedColor"/>
+<label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="S/ 0.00" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="1" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="VAL-49-049">
+<fontDescription key="fontDescription" type="boldSystem" pointSize="40"/>
+<color key="textColor" red="1.0000" green="1.0000" blue="1.0000" alpha="1.0" colorSpace="custom" customColorSpace="sRGB"/>
+<nil key="highlightedColor"/>
 </label>
-    </subviews>
+<label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Pago fijo durante todo el plazo" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="1" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LBL-53-053">
+<fontDescription key="fontDescription" type="system" pointSize="14"/>
+<color key="textColor" red="1.0000" green="1.0000" blue="1.0000" alpha="0.7" colorSpace="custom" customColorSpace="sRGB"/>
+<nil key="highlightedColor"/>
+</label>
+</subviews>
 </stackView>
-<stackView opaque="NO" contentMode="scaleToFill" axis="horizontal" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="ROW-23-023">
-    <subviews>
-<label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="IGV (18 %)" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LBL-24-024">
-    <fontDescription key="fontDescription" type="system" pointSize="17"/>
-    <nil key="textColor"/>
-    <nil key="highlightedColor"/>
-</label>
-<label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="S/ 0.00" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="VAL-22-022">
-    <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
-    <nil key="textColor"/>
-    <nil key="highlightedColor"/>
-</label>
-    </subviews>
-</stackView>
-<stackView opaque="NO" contentMode="scaleToFill" axis="horizontal" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="ROW-27-027">
-    <subviews>
-<label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Monto base" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LBL-28-028">
-    <fontDescription key="fontDescription" type="system" pointSize="17"/>
-    <nil key="textColor"/>
-    <nil key="highlightedColor"/>
-</label>
-<label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="S/ 0.00" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="VAL-26-026">
-    <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
-    <nil key="textColor"/>
-    <nil key="highlightedColor"/>
-</label>
-    </subviews>
-</stackView>
-<stackView opaque="NO" contentMode="scaleToFill" axis="horizontal" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="ROW-31-031">
-    <subviews>
-<label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Intereses totales" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LBL-32-032">
-    <fontDescription key="fontDescription" type="system" pointSize="17"/>
-    <nil key="textColor"/>
-    <nil key="highlightedColor"/>
-</label>
-<label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="S/ 0.00" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="VAL-30-030">
-    <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
-    <nil key="textColor"/>
-    <nil key="highlightedColor"/>
-</label>
-    </subviews>
-</stackView>
-<stackView opaque="NO" contentMode="scaleToFill" axis="horizontal" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="ROW-35-035">
-    <subviews>
-<label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Total a pagar" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LBL-36-036">
-    <fontDescription key="fontDescription" type="system" pointSize="17"/>
-    <nil key="textColor"/>
-    <nil key="highlightedColor"/>
-</label>
-<label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="S/ 0.00" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="VAL-34-034">
-    <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
-    <nil key="textColor"/>
-    <nil key="highlightedColor"/>
-</label>
-    </subviews>
-</stackView>
-<stackView opaque="NO" contentMode="scaleToFill" axis="horizontal" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="ROW-39-039">
-    <subviews>
-<label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Cuota mensual" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LBL-40-040">
-    <fontDescription key="fontDescription" type="system" pointSize="17"/>
-    <nil key="textColor"/>
-    <nil key="highlightedColor"/>
-</label>
-<label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="S/ 0.00" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="VAL-38-038">
-    <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
-    <nil key="textColor"/>
-    <nil key="highlightedColor"/>
-</label>
-    </subviews>
-</stackView>
-    </subviews>
-</stackView>
-                </subviews>
-                <viewLayoutGuide key="safeArea" id="SAF-43-043"/>
-                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+</subviews>
 <constraints>
-    <constraint firstItem="STK-42-042" firstAttribute="top" secondItem="SAF-43-043" secondAttribute="top" constant="24" id="CTT-49-049"/>
-    <constraint firstItem="STK-42-042" firstAttribute="leading" secondItem="SAF-43-043" secondAttribute="leading" constant="20" id="CTL-50-050"/>
-    <constraint firstItem="SAF-43-043" firstAttribute="trailing" secondItem="STK-42-042" secondAttribute="trailing" constant="20" id="CTR-51-051"/>
+<constraint firstItem="STK-51-051" firstAttribute="top" secondItem="CRD-78-078" secondAttribute="top" constant="24" id="CN-79-079"/>
+<constraint firstItem="STK-51-051" firstAttribute="leading" secondItem="CRD-78-078" secondAttribute="leading" constant="24" id="CN-80-080"/>
+<constraint firstItem="CRD-78-078" firstAttribute="trailing" secondItem="STK-51-051" secondAttribute="trailing" constant="24" id="CN-81-081"/>
+<constraint firstItem="CRD-78-078" firstAttribute="bottom" secondItem="STK-51-051" secondAttribute="bottom" constant="24" id="CN-82-082"/>
 </constraints>
-            </view>
-            <navigationItem key="navigationItem" title="Resultado" id="NAI-52-052"/>
-            <connections>
-<outlet property="lblSubtotal" destination="VAL-18-018" id="OUT-21-021"/>
-<outlet property="lblIGV" destination="VAL-22-022" id="OUT-25-025"/>
-<outlet property="lblMontoBase" destination="VAL-26-026" id="OUT-29-029"/>
-<outlet property="lblIntereses" destination="VAL-30-030" id="OUT-33-033"/>
-<outlet property="lblTotal" destination="VAL-34-034" id="OUT-37-037"/>
-<outlet property="lblCuota" destination="VAL-38-038" id="OUT-41-041"/>
-            </connections>
-        </viewController>
-        <placeholder placeholderIdentifier="IBFirstResponder" id="FRS-53-053" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
-    </objects>
-    <point key="canvasLocation" x="600" y="0"/>
+<userDefinedRuntimeAttributes><userDefinedRuntimeAttribute type="boolean" keyPath="destacada" value="YES"/></userDefinedRuntimeAttributes>
+</view>
+<label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="DETALLE DE LA OPERACIÓN" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="1" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LBL-83-083">
+<fontDescription key="fontDescription" type="system" weight="semibold" pointSize="12"/>
+<color key="textColor" red="0.4196" green="0.4471" blue="0.5020" alpha="1.0" colorSpace="custom" customColorSpace="sRGB"/>
+<nil key="highlightedColor"/>
+</label>
+<view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="CRD-84-084" customClass="TarjetaView" customModule="VentaPlazos" customModuleProvider="target">
+<subviews>
+<stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="16"  translatesAutoresizingMaskIntoConstraints="NO" id="STK-76-076">
+<subviews>
+<stackView opaque="NO" contentMode="scaleToFill" axis="horizontal" spacing="12"  translatesAutoresizingMaskIntoConstraints="NO" id="ROW-55-055">
+<subviews>
+<label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Subtotal" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="1" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LBL-56-056">
+<fontDescription key="fontDescription" type="system" pointSize="16"/>
+<color key="textColor" red="0.4196" green="0.4471" blue="0.5020" alpha="1.0" colorSpace="custom" customColorSpace="sRGB"/>
+<nil key="highlightedColor"/>
+</label>
+<label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="252" verticalHuggingPriority="251" text="S/ 0.00" textAlignment="right" lineBreakMode="tailTruncation" numberOfLines="1" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="VAL-54-054">
+<fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16"/>
+<color key="textColor" red="0.1098" green="0.1373" blue="0.2000" alpha="1.0" colorSpace="custom" customColorSpace="sRGB"/>
+<nil key="highlightedColor"/>
+</label>
+</subviews>
+</stackView>
+<stackView opaque="NO" contentMode="scaleToFill" axis="horizontal" spacing="12"  translatesAutoresizingMaskIntoConstraints="NO" id="ROW-59-059">
+<subviews>
+<label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="IGV (18 %)" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="1" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LBL-60-060">
+<fontDescription key="fontDescription" type="system" pointSize="16"/>
+<color key="textColor" red="0.4196" green="0.4471" blue="0.5020" alpha="1.0" colorSpace="custom" customColorSpace="sRGB"/>
+<nil key="highlightedColor"/>
+</label>
+<label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="252" verticalHuggingPriority="251" text="S/ 0.00" textAlignment="right" lineBreakMode="tailTruncation" numberOfLines="1" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="VAL-58-058">
+<fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16"/>
+<color key="textColor" red="0.1098" green="0.1373" blue="0.2000" alpha="1.0" colorSpace="custom" customColorSpace="sRGB"/>
+<nil key="highlightedColor"/>
+</label>
+</subviews>
+</stackView>
+<stackView opaque="NO" contentMode="scaleToFill" axis="horizontal" spacing="12"  translatesAutoresizingMaskIntoConstraints="NO" id="ROW-63-063">
+<subviews>
+<label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Monto base" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="1" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LBL-64-064">
+<fontDescription key="fontDescription" type="system" pointSize="16"/>
+<color key="textColor" red="0.4196" green="0.4471" blue="0.5020" alpha="1.0" colorSpace="custom" customColorSpace="sRGB"/>
+<nil key="highlightedColor"/>
+</label>
+<label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="252" verticalHuggingPriority="251" text="S/ 0.00" textAlignment="right" lineBreakMode="tailTruncation" numberOfLines="1" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="VAL-62-062">
+<fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16"/>
+<color key="textColor" red="0.1098" green="0.1373" blue="0.2000" alpha="1.0" colorSpace="custom" customColorSpace="sRGB"/>
+<nil key="highlightedColor"/>
+</label>
+</subviews>
+</stackView>
+<stackView opaque="NO" contentMode="scaleToFill" axis="horizontal" spacing="12"  translatesAutoresizingMaskIntoConstraints="NO" id="ROW-67-067">
+<subviews>
+<label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Intereses totales" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="1" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LBL-68-068">
+<fontDescription key="fontDescription" type="system" pointSize="16"/>
+<color key="textColor" red="0.4196" green="0.4471" blue="0.5020" alpha="1.0" colorSpace="custom" customColorSpace="sRGB"/>
+<nil key="highlightedColor"/>
+</label>
+<label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="252" verticalHuggingPriority="251" text="S/ 0.00" textAlignment="right" lineBreakMode="tailTruncation" numberOfLines="1" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="VAL-66-066">
+<fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16"/>
+<color key="textColor" red="0.1098" green="0.1373" blue="0.2000" alpha="1.0" colorSpace="custom" customColorSpace="sRGB"/>
+<nil key="highlightedColor"/>
+</label>
+</subviews>
+</stackView>
+<view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="SEP-70-070">
+<color key="backgroundColor" red="0.8902" green="0.9098" blue="0.9373" alpha="1.0" colorSpace="custom" customColorSpace="sRGB"/>
+<constraints><constraint firstAttribute="height" constant="1" id="HGT-71-071"/></constraints>
+</view>
+<stackView opaque="NO" contentMode="scaleToFill" axis="horizontal" spacing="12"  translatesAutoresizingMaskIntoConstraints="NO" id="ROW-73-073">
+<subviews>
+<label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Total a pagar" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="1" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LBL-74-074">
+<fontDescription key="fontDescription" type="boldSystem" pointSize="18"/>
+<color key="textColor" red="0.1098" green="0.1373" blue="0.2000" alpha="1.0" colorSpace="custom" customColorSpace="sRGB"/>
+<nil key="highlightedColor"/>
+</label>
+<label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="252" verticalHuggingPriority="251" text="S/ 0.00" textAlignment="right" lineBreakMode="tailTruncation" numberOfLines="1" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="VAL-72-072">
+<fontDescription key="fontDescription" type="boldSystem" pointSize="20"/>
+<color key="textColor" red="0.0392" green="0.1804" blue="0.4314" alpha="1.0" colorSpace="custom" customColorSpace="sRGB"/>
+<nil key="highlightedColor"/>
+</label>
+</subviews>
+</stackView>
+</subviews>
+</stackView>
+</subviews>
+<constraints>
+<constraint firstItem="STK-76-076" firstAttribute="top" secondItem="CRD-84-084" secondAttribute="top" constant="20" id="CN-85-085"/>
+<constraint firstItem="STK-76-076" firstAttribute="leading" secondItem="CRD-84-084" secondAttribute="leading" constant="20" id="CN-86-086"/>
+<constraint firstItem="CRD-84-084" firstAttribute="trailing" secondItem="STK-76-076" secondAttribute="trailing" constant="20" id="CN-87-087"/>
+<constraint firstItem="CRD-84-084" firstAttribute="bottom" secondItem="STK-76-076" secondAttribute="bottom" constant="20" id="CN-88-088"/>
+</constraints>
+
+</view>
+</subviews>
+</stackView>
+</subviews>
+<viewLayoutGuide key="safeArea" id="SAF-89-089"/>
+<color key="backgroundColor" red="0.9608" green="0.9686" blue="0.9804" alpha="1.0" colorSpace="custom" customColorSpace="sRGB"/>
+<constraints>
+<constraint firstItem="STK-77-077" firstAttribute="top" secondItem="SAF-89-089" secondAttribute="top" constant="28" id="CN-90-090"/>
+<constraint firstItem="STK-77-077" firstAttribute="leading" secondItem="SAF-89-089" secondAttribute="leading" constant="20" id="CN-91-091"/>
+<constraint firstItem="SAF-89-089" firstAttribute="trailing" secondItem="STK-77-077" secondAttribute="trailing" constant="20" id="CN-92-092"/>
+</constraints>
+</view>
+<navigationItem key="navigationItem" title="Resultado" id="NAI-95-095"/>
+<connections>
+<outlet property="lblCuota" destination="VAL-49-049" id="OUT-50-050"/>
+<outlet property="lblSubtotal" destination="VAL-54-054" id="OUT-57-057"/>
+<outlet property="lblIGV" destination="VAL-58-058" id="OUT-61-061"/>
+<outlet property="lblMontoBase" destination="VAL-62-062" id="OUT-65-065"/>
+<outlet property="lblIntereses" destination="VAL-66-066" id="OUT-69-069"/>
+<outlet property="lblTotal" destination="VAL-72-072" id="OUT-75-075"/>
+</connections>
+</viewController>
+<placeholder placeholderIdentifier="IBFirstResponder" id="FRS-96-096" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+</objects>
+<point key="canvasLocation" x="600" y="0"/>
 </scene>
-    </scenes>
-    <resources>
-        <systemColor name="systemBackgroundColor">
-            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
-        </systemColor>
-    </resources>
+</scenes>
 </document>

@@ -13,6 +13,7 @@
 		BB0000000000000000000004 /* NuevaVentaViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000004 /* NuevaVentaViewController.swift */; };
 		BB0000000000000000000005 /* ResultadoViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000005 /* ResultadoViewController.swift */; };
 		BB0000000000000000000006 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000006 /* Main.storyboard */; };
+		BB0000000000000000000007 /* Estilo.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000009 /* Estilo.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -24,6 +25,7 @@
 		AA0000000000000000000006 /* Main.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = Main.storyboard; sourceTree = "<group>"; };
 		AA0000000000000000000007 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		AA0000000000000000000008 /* VentaPlazos.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = VentaPlazos.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA0000000000000000000009 /* Estilo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Estilo.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -51,6 +53,7 @@
 				AA0000000000000000000003 /* VentaModel.swift */,
 				AA0000000000000000000004 /* NuevaVentaViewController.swift */,
 				AA0000000000000000000005 /* ResultadoViewController.swift */,
+				AA0000000000000000000009 /* Estilo.swift */,
 				AA0000000000000000000006 /* Main.storyboard */,
 				AA0000000000000000000001 /* AppDelegate.swift */,
 				AA0000000000000000000002 /* SceneDelegate.swift */,
@@ -142,6 +145,7 @@
 				BB0000000000000000000003 /* VentaModel.swift in Sources */,
 				BB0000000000000000000004 /* NuevaVentaViewController.swift in Sources */,
 				BB0000000000000000000005 /* ResultadoViewController.swift in Sources */,
+				BB0000000000000000000007 /* Estilo.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -197,6 +201,7 @@
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -223,6 +228,7 @@
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
